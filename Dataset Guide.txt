@@ -1,0 +1,21 @@
+CARDIOVASCULAR DISEASE DATASET – DATA GUIDE
+
+1. DATASET INFORMATION
+
+Dataset Name: Cardiovascular Disease Dataset
+Original Source: Kaggle
+Dataset Author: Akshat Shaw
+Dataset Link: https://www.kaggle.com/datasets/akshatshaw7/cardiovascular-disease-dataset
+
+The dataset contains demographic, clinical, and lifestyle-related information used to develop and evaluate 
+machine learning models for classifying cardiovascular disease status.
+
+2. DATASET STRUCTURE
+
+The original downloaded dataset contains:
+
+Total observations: 18,474
+
+Total columns: 14
+
+Target variable: cardio
